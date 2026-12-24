@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @inteltechsys
+/src/backend/database.py      @inteltechsys
+/src/backend/routers/auth.py  @inteltechsys
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @inteltechsys
